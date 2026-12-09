@@ -1,15 +1,19 @@
-# Does the Superhost badge work?
+# Should Airbnb keep promoting the Superhost badge?
 
-San Francisco Airbnb, Inside Airbnb snapshots Mar / Jun / Sep 2026. I wanted to know whether the Superhost badge actually helps a listing earn more — or whether Superhost listings just belong to hosts who were already doing well.
+Airbnb created Superhost as a trust signal. If I were an analyst on the host team, the questions would be: **should Airbnb keep promoting the badge as a way for hosts to earn more, and should it worry that hosts with 6+ listings earn far less per listing?** There is no real stakeholder here. I framed it as if there were, using public data.
 
-**Data**: [Inside Airbnb, San Francisco](https://insideairbnb.com/get-the-data/)  
+**Data**: [Inside Airbnb, San Francisco](https://insideairbnb.com/get-the-data/), snapshots Mar / Jun / Sep 2026  
 **Tools**: SQL (DuckDB)
 
-→ [Full write-up on my portfolio](https://chia-chang.github.io/)
+## Short answer
+
+- **Don't sell the badge as a revenue tool yet.** Among comparable listings (active 1-bedroom entire homes), Superhost listings earn about twice as much ($49,103 vs. $25,307 a year, est.). But hosts who later gained the badge were already growing faster *before* they got it, so most of that gap is who gets the badge, not what the badge does.
+- **To actually know, run a test.** A randomised experiment, or follow hosts who gain the badge for a full 12 months.
+- **Host scale is the bigger gap.** In the same slice, single-listing hosts earn a median $48,940 per listing, 2–5 listings $32,640, 6+ listings $15,686. It comes from nights booked, not price. This shows a pattern, not a cause.
 
 ## Overview
 
-Airbnb gives out Superhost as a trust signal. The question is whether it is worth promoting, giving more exposure to, or changing the bar for. I split "working" into three parts: price (do guests pay more?), nights booked (does it get booked more often?), and revenue (does the host actually earn more?).
+I split "does the badge work" into three parts: price (do guests pay more?), nights booked (does it get booked more often?), and revenue (does the host actually earn more?).
 
 ## My read on this
 
@@ -39,8 +43,8 @@ Active 1-bedroom entire homes only (Superhost 689, not Superhost 319):
 | Median nights booked, last 12 months (est.) | 240 | 120 |
 | Median revenue, last 12 months (est.) | $49,103 | $25,307 |
 
-- On price, there is no clear premium, about 11% higher once you compare like with like. Across all priced listings, Superhost even looks cheaper ($256 vs. $283), because the mix is different: 66% of Superhost listings are entire homes, vs. 54% of the others.
-- On nights and revenue, Superhost listings are about twice as high. But that gap is real and still not proof the badge caused it.
+- On price, the premium is small: about 11% higher once you compare like with like. Across all priced listings, Superhost even looks cheaper ($256 vs. $283), because the mix is different: 66% of Superhost listings are entire homes, vs. 54% of the others.
+- On nights and revenue, Superhost listings are about twice as high. The gap is real, but it is not proof the badge caused it.
 
 ## The before-after check
 

@@ -13,15 +13,15 @@ Airbnb gives out Superhost as a trust signal. The question is whether it is wort
 
 ## My read on this
 
-A snapshot comparison alone cannot answer this. Superhost is not given out at random — a host needs a 4.8+ rating, a 90%+ response rate within 24 hours, under 1% cancellations, and at least 10 stays in the last 12 months. So the hosts who have the badge are already the active, highly rated ones. If I only compare Superhost vs. not, I am mostly comparing two different kinds of hosts.
+A snapshot comparison alone cannot answer this. Superhost is not given out at random, a host needs a 4.8+ rating, a 90%+ response rate within 24 hours, under 1% cancellations, and at least 10 stays in the last 12 months. So the hosts who have the badge are already the active, highly rated ones. If I only compare Superhost vs. not, I am mostly comparing two different kinds of hosts.
 
 That is why I did it in three steps: compare fairly in one snapshot, follow the same hosts over time, then match hosts who gained the badge against similar hosts who did not.
 
 ## What I did
 
-- Cleaned the price (stored as text like `$195.50`), and treated blank price as missing, never $0. 1,714 listings have no price.
+- Cleaned the price formatting (stored as text like `$195.50`), and treated blank price as missing, never $0. 1714 listings have no price.
 - Used medians, not means. The mean price is $462, the median is $267, the max is $99,999.
-- Compared within room type first, then only active listings, then only active 1-bedroom entire homes — the strictest cut, so the two groups are actually comparable.
+- Compared within room type first, then only active listings, then only active 1-bedroom entire homes, the strictest cut, so the two groups are actually comparable.
 - Followed the same hosts across three snapshots (Mar 16, Jun 14, Sep 14, 2026) to see what changed when they gained the badge.
 - Matched hosts who gained the badge Jun→Sep against similar hosts who stayed non-Superhost, on neighbourhood and Jun price within $50.
 
@@ -39,7 +39,7 @@ Active 1-bedroom entire homes only (Superhost 689, not Superhost 319):
 | Median nights booked, last 12 months (est.) | 240 | 120 |
 | Median revenue, last 12 months (est.) | $49,103 | $25,307 |
 
-- On price, there is no clear premium — about 11% higher once you compare like with like. Across all priced listings, Superhost even looks cheaper ($256 vs. $283), because the mix is different: 66% of Superhost listings are entire homes, vs. 54% of the others.
+- On price, there is no clear premium, about 11% higher once you compare like with like. Across all priced listings, Superhost even looks cheaper ($256 vs. $283), because the mix is different: 66% of Superhost listings are entire homes, vs. 54% of the others.
 - On nights and revenue, Superhost listings are about twice as high. But that gap is real and still not proof the badge caused it.
 
 ## The before-after check
@@ -48,7 +48,9 @@ This is the part that changed my mind.
 
 I took hosts who were not Superhost in Mar and Jun, and became Superhost in Sep (51 listings), and matched them 1:1 with hosts who stayed non-Superhost in all three snapshots (181 listings), on neighbourhood and Jun price. 42 pairs.
 
-The matched hosts who gained the badge were already rising faster *before* gaining it: in Mar→Jun, their revenue rose $5,429 (median change) vs. $318 for the controls, and their nights rose 11 vs. 0. After gaining the badge, in Jun→Sep, the gap did not get bigger in a clean way. The diff-in-diff — post gap minus pre gap — is -$8.67 on price, +$2,684 on revenue, +16.5 nights, with only about 40 pairs. I do not trust the revenue number as an effect size; it moves by thousands of dollars if I change the matching rule.
+The matched hosts who gained the badge were already rising faster *before* gaining it: in Mar→Jun, their revenue rose $5,429 (median change) vs. $318 for the controls, and their nights rose 11 vs. 0. After gaining the badge, in Jun→Sep, the gap did not get bigger in a clean way. 
+
+The diff-in-diff — post gap minus pre gap — is -$8.67 on price, +$2,684 on revenue, +16.5 nights, with only about 40 pairs. I do not trust the revenue number as an effect size; it moves by thousands of dollars if I change the matching rule.
 
 My read: the snapshot premium is mostly selection. The hosts about to gain the badge were already on an upward track. With three snapshots and a 3-month window, I cannot call it a null effect either — revenue and nights are 12-month rolling estimates, so three months can barely move them.
 

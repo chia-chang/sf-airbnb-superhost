@@ -1,0 +1,4 @@
+# Local only — not the data files
+*.duckdb
+__pycache__/
+.ipynb_checkpoints/

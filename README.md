@@ -3,7 +3,7 @@
 Airbnb created Superhost as a trust signal. If I were an analyst on the host team, the questions would be: **should Airbnb keep promoting the badge as a way for hosts to earn more, and should it worry that hosts with 6+ listings earn far less per listing?** There is no real stakeholder here. I framed it as if there were, using public data.
 
 **Data**: [Inside Airbnb, San Francisco](https://insideairbnb.com/get-the-data/), snapshots Mar, Jun, Sep 2026  
-**Tools**: SQL (DuckDB)
+**Tools**: SQL (DuckDB) 
 
 ## Short answer
 

@@ -17,7 +17,7 @@ I split "does the badge work" into three parts: price (do guests pay more?), nig
 
 ## My read on this
 
-A snapshot comparison alone cannot answer this. Superhost is not given out at random, a host needs a 4.8+ rating, a 90%+ response rate within 24 hours, under 1% cancellations, and at least 10 stays in the last 12 months. So the hosts who have the badge are already the active, highly rated ones. If I only compare Superhost vs. not, I am mostly comparing two different kinds of hosts.
+A snapshot comparison alone cannot answer this. Superhost is not given out randomly, a host needs a 4.8+ rating, a 90%+ response rate within 24 hours, under 1% cancellations, and at least 10 stays in the last 12 months. So the hosts who have the badge are already the active, highly rated ones. If I only compare Superhost vs. not, I am mostly comparing two different kinds of hosts.
 
 That is why I did it in three steps: compare fairly in one snapshot, follow the same hosts over time, then match hosts who gained the badge against similar hosts who did not.
 
